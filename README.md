@@ -411,7 +411,7 @@ Welcome to my DSA solutions portfolio! This repository contains my solved proble
 
 Synced automatically by SolveBase.
 
-**Total solved: 63**
+**Total solved: 64**
 
 ## Codeforces
 
@@ -461,13 +461,13 @@ Solutions organized by difficulty rating.
 
 Solutions organized by difficulty level.
 
-**Solved: 63**
+**Solved: 64**
 
 | Difficulty | Solved |
 | --- | --- |
 | [Basic](./GFG/Basic) | 24 |
 | [Easy](./GFG/Easy) | 10 |
-| [Medium](./GFG/Medium) | 29 |
+| [Medium](./geeksforgeeks/Medium) | 30 |
 
 
 _Last updated: 2026-12-01_
