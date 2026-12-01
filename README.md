@@ -403,3 +403,72 @@ Welcome to my DSA solutions portfolio! This repository contains my solved proble
 | 6 | [Size of Doubly Linked List](https://practice.geeksforgeeks.org/problems/size-of-doubly-linked-list--114556/1) | GeeksforGeeks | Basic | C_CPP | [Code](./GFG/Basic/0_SizeOfDoublyLinkedList.cpp) |
 | 7 | [Stack using Linked List](https://practice.geeksforgeeks.org/problems/implement-stack-using-linked-list/1) | GeeksforGeeks | Basic | C_CPP | [Code](./GFG/Basic/0_StackUsingLinkedList.cpp) |
 <!-- COMMITDSA_END -->
+
+---
+
+<!-- cf-sync -->
+# Competitive Programming Solutions
+
+Synced automatically by SolveBase.
+
+**Total solved: 63**
+
+## Codeforces
+
+Solutions by [Codeforces](https://codeforces.com/profile/), organized by difficulty rating.
+
+**Solved: 0**
+
+| Difficulty | Solved |
+| --- | --- |
+| — | 0 |
+
+
+## LeetCode
+
+Solutions organized by primary topic folder.
+
+**Solved: 0**
+
+| Topic | Solved |
+| --- | --- |
+| — | 0 |
+
+
+## CSES
+
+Solutions from the CSES Problem Set, organized by section.
+
+**Solved: 0**
+
+| Section | Solved |
+| --- | --- |
+| — | 0 |
+
+
+## CodeChef
+
+Solutions organized by difficulty rating.
+
+**Solved: 0**
+
+| Difficulty | Solved |
+| --- | --- |
+| — | 0 |
+
+
+## GeeksforGeeks
+
+Solutions organized by difficulty level.
+
+**Solved: 63**
+
+| Difficulty | Solved |
+| --- | --- |
+| [Basic](./GFG/Basic) | 24 |
+| [Easy](./GFG/Easy) | 10 |
+| [Medium](./GFG/Medium) | 29 |
+
+
+_Last updated: 2026-12-01_
+<!-- /cf-sync -->
