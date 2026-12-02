@@ -1,0 +1,33 @@
+
+class Solution {
+  public:
+
+    string postToInfix(string exp) {
+
+        stack<string> st;
+
+        for (char ch : exp) {
+
+            // If operand
+            if (isalnum(ch)) {
+                st.push(string(1, ch));
+            }
+
+            // If operator
+            else {
+
+                string op2 = st.top();
+                st.pop();
+
+                string op1 = st.top();
+                st.pop();
+
+                string temp = "(" + op1 + ch + op2 + ")";
+
+                st.push(temp);
+            }
+        }
+
+        return st.top();
+    }
+};
