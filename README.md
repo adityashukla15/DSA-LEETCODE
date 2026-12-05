@@ -418,7 +418,7 @@ Welcome to my DSA solutions portfolio! This repository contains my solved proble
 
 Synced automatically by SolveBase.
 
-**Total solved: 69**
+**Total solved: 70**
 
 ## Codeforces
 
@@ -435,11 +435,11 @@ Solutions by [Codeforces](https://codeforces.com/profile/), organized by difficu
 
 Solutions organized by primary topic folder.
 
-**Solved: 0**
+**Solved: 1**
 
 | Topic | Solved |
 | --- | --- |
-| — | 0 |
+| [stack](./leetcode/stack) | 1 |
 
 
 ## CSES
@@ -477,5 +477,5 @@ Solutions organized by difficulty level.
 | [Medium](./geeksforgeeks/Medium) | 35 |
 
 
-_Last updated: 2026-12-03_
+_Last updated: 2026-12-05_
 <!-- /cf-sync -->
