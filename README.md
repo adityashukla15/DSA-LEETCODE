@@ -418,7 +418,7 @@ Welcome to my DSA solutions portfolio! This repository contains my solved proble
 
 Synced automatically by SolveBase.
 
-**Total solved: 72**
+**Total solved: 73**
 
 ## Codeforces
 
@@ -435,10 +435,11 @@ Solutions by [Codeforces](https://codeforces.com/profile/), organized by difficu
 
 Solutions organized by primary topic folder.
 
-**Solved: 2**
+**Solved: 3**
 
 | Topic | Solved |
 | --- | --- |
+| [dynamic-programming](./leetcode/dynamic-programming) | 1 |
 | [stack](./leetcode/stack) | 2 |
 
 
@@ -477,5 +478,5 @@ Solutions organized by difficulty level.
 | [Medium](./geeksforgeeks/Medium) | 36 |
 
 
-_Last updated: 2026-12-06_
+_Last updated: 2026-12-07_
 <!-- /cf-sync -->
