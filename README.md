@@ -427,7 +427,7 @@ Welcome to my DSA solutions portfolio! This repository contains my solved proble
 
 Synced automatically by SolveBase.
 
-**Total solved: 75**
+**Total solved: 76**
 
 ## Codeforces
 
@@ -444,13 +444,13 @@ Solutions by [Codeforces](https://codeforces.com/profile/), organized by difficu
 
 Solutions organized by primary topic folder.
 
-**Solved: 5**
+**Solved: 6**
 
 | Topic | Solved |
 | --- | --- |
 | [dynamic-programming](./leetcode/dynamic-programming) | 2 |
 | [stack](./leetcode/stack) | 2 |
-| [tree](./leetcode/tree) | 1 |
+| [tree](./leetcode/tree) | 2 |
 
 
 ## CSES
@@ -488,5 +488,5 @@ Solutions organized by difficulty level.
 | [Medium](./geeksforgeeks/Medium) | 36 |
 
 
-_Last updated: 2026-12-09_
+_Last updated: 2026-12-10_
 <!-- /cf-sync -->
